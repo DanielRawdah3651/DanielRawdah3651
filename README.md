@@ -16,7 +16,7 @@ If you’re interested in collaborating or discussing any of my projects, feel f
 
 ---
 
-## 🚀 Favorite Projects
+## Projects
 
 <table>
   <tr>
