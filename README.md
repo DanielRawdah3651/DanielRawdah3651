@@ -30,7 +30,7 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/Autonomous-Maze-Exploration-ROS2-SLAM-YOLO">
-        <img src="https://raw.githubusercontent.com/DanielRawdah3651/Autonomous-Maze-Exploration-ROS2-SLAM-YOLO/main/captures/20261206_120233_raw.jpg" alt="Autonomous Maze Exploration Gazebo Simulation" height="280" />
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/Autonomous-Maze-Exploration-ROS2-SLAM-YOLO/main/autonomous_maze_portfolio_assets/images/fig1_gazebo_maze_environment.png" alt="Autonomous Maze Exploration Gazebo Simulation" height="280" />
       </a>
       <br />
       <a href="https://github.com/DanielRawdah3651/Autonomous-Maze-Exploration-ROS2-SLAM-YOLO"><b>Autonomous Maze Exploration, SLAM & YOLO11n</b></a><br />
