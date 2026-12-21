@@ -30,10 +30,10 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/ROS2-SLAM-Raspberry-Pi-Arduino-Navigating-Robot">
-        <!-- <img src="IMAGE_URL" width="420" /> -->
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/ROS2-SLAM-Raspberry-Pi-Arduino-Navigating-Robot/main/ROS2_SLAM_Robot_Photos/fig1_robot_prototype.jpg" alt="ROS 2 SLAM Navigating Robot Prototype" height="280" />
       </a>
       <br />
-      <b>ROS 2 SLAM Navigating Robot</b><br />
+      <a href="https://github.com/DanielRawdah3651/ROS2-SLAM-Raspberry-Pi-Arduino-Navigating-Robot"><b>ROS 2 SLAM Navigating Robot</b></a><br />
       <sup>Autonomous mapping vehicle using an RPLiDAR, a Raspberry Pi running ROS 2, and an Arduino motor controller.</sup>
     </td>
   </tr>
