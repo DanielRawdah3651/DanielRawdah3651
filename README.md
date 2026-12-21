@@ -33,10 +33,10 @@ If you’re interested in collaborating or discussing any of my projects, feel f
   <tr>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/Smart-Cane-for-the-Visually-Impaired-Stair-Navigation-and-Detection">
-        <!-- <img src="IMAGE_URL" width="420" /> -->
+        <img src="https://github.com/user-attachments/assets/0624e8bc-dba6-40ad-91e5-a5d2edae3711" alt="Smart cane prototype" width="420" />
       </a>
       <br />
-      <b>Assistive Smart Cane for Staircase Detection</b><br />
+      <a href="https://github.com/DanielRawdah3651/Smart-Cane-for-the-Visually-Impaired-Stair-Navigation-and-Detection"><b>Development of an Assistive Smart-Cane for Staircase Detection and Safe Navigation Using Computer Vision and LiDAR Sensing</b></a><br />
       <sup>Accepted IEEE Healthcom 2026 paper. YOLOv5n stair and handrail detection plus vertical LiDAR stair classification on a Raspberry Pi 4.</sup>
     </td>
     <td align="center">
