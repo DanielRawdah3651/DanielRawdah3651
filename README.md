@@ -49,7 +49,7 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System">
-        <img src="https://raw.githubusercontent.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System/main/images/fig1_neosorter_prototype_cad.png" alt="NeoSorter AI Waste Sorting Prototype" height="280" />
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System/main/NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" alt="NeoSorter AI Waste Sorting Prototype" height="280" />
       </a>
       <br />
       <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System"><b>NeoSorter: AI Waste Sorting System</b></a><br />
