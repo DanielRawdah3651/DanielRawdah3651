@@ -48,11 +48,11 @@ If you’re interested in collaborating or discussing any of my projects, feel f
       <sup>Physical differential-drive mapping robot using RPLiDAR A1, Raspberry Pi 4 running SLAM Toolbox, and an Arduino Uno motor controller.</sup>
     </td>
     <td align="center">
-      <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" width="420" /> -->
+      <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System">
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System/main/images/fig1_neosorter_prototype_cad.png" alt="NeoSorter AI Waste Sorting Prototype" height="280" />
       </a>
       <br />
-      <b>NeoSorter: AI Waste Sorting System</b><br />
+      <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System"><b>NeoSorter: AI Waste Sorting System</b></a><br />
       <sup>Patent-pending startup. AI-powered trash and recycling sorter with Arduino-driven servos. Won $4,500 in innovation challenges.</sup>
     </td>
   </tr>
