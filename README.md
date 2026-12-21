@@ -6,24 +6,13 @@ I primarily work in **Python, C/C++, and Verilog**, building prototypes that con
 
 I conduct research in **neuromorphic (event-based) imaging** for detection, tracking, and depth perception under an IEEE Fellow, and my smart-cane paper is **accepted at IEEE Healthcom 2026**. I’m the founding president of the **Robotics & AI Club** and the **IEEE Aerospace and Electronics Systems Society** at Manhattan University, and co-founder of **NeoSorter Engineering** (patent pending).
 
-If you’re interested in collaborating or discussing any of my projects, feel free to connect!
+If you’re interested in collaborating or discussing any of my projects, feel free to connect! Reach out to me at drawdah01@manhattan.edu, or connect with me on LinkedIn
 
 <p align="left">
   <!-- LinkedIn: replace YOUR-LINKEDIN with your profile slug -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+  <a href="[https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/daniel-rawdah-9258b3239/)">
     <img alt="LinkedIn" title="Connect with me on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoSource=feather&logo=linkedin&logoColor=white" />
   </a>
-
-  <!-- GitHub Followers -->
-  <a href="https://github.com/DanielRawdah3651?tab=followers">
-    <img alt="GitHub followers" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/DanielRawdah3651?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&logoColor=white&label=Follow" />
-  </a>
-
-  <!-- Email -->
-  <a href="mailto:drawdah01@manhattan.edu">
-    <img alt="Email" title="Email me" src="https://img.shields.io/badge/Email-Contact-CE4630?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
 
 ---
 
