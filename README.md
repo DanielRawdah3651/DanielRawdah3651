@@ -9,10 +9,10 @@ I conduct research in **neuromorphic (event-based) imaging** for detection, trac
 If you’re interested in collaborating or discussing any of my projects, feel free to connect! Reach out to me at drawdah01@manhattan.edu, or connect with me on LinkedIn
 
 <p align="left">
-  <!-- LinkedIn: replace YOUR-LINKEDIN with your profile slug -->
-  <a href="[https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/daniel-rawdah-9258b3239/)">
+  <a href="https://www.linkedin.com/in/daniel-rawdah-9258b3239/">
     <img alt="LinkedIn" title="Connect with me on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoSource=feather&logo=linkedin&logoColor=white" />
   </a>
+</p>
 
 ---
 
