@@ -66,10 +66,7 @@ If you’re interested in collaborating or discussing any of my projects, feel f
       <b>DE2-115 FPGA Digital Design</b><br />
       <sup>Verilog modules and testbenches (adders, comparators, counters) simulated in ModelSim and Quartus Prime.</sup>
     </td>
-  </tr>
-
-  <tr>
-    <td colspan="2" align="center">
+    <td align="center">
       <a href="https://github.com/DanielRawdah3651">
         <!-- <img src="IMAGE_URL" width="420" /> -->
       </a>
