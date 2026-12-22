@@ -67,12 +67,12 @@ If you’re interested in collaborating or discussing any of my projects, feel f
       <sup>Common-source amplifier, source follower, and MOSFET switch. Measured Q-point, gain, and output resistance compared with theory, plus a NOT-gate switch test.</sup>
     </td>
     <td align="center">
-      <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" height="280" /> -->
+      <a href="https://github.com/DanielRawdah3651/KiCAD-PCB-Design-AIAA-DBF">
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/KiCAD-PCB-Design-AIAA-DBF/main/KiCAD_PCB_Images/images/dbf_mission3_pcb_layout.jpg" alt="KiCAD PCB layout of the AIAA DBF Mission 3 board" height="280" />
       </a>
       <br />
-      <b>KiCAD PCB Design</b><br />
-      <sup>Schematic capture and board layout, the foundation for custom PCBs in my Design-Build-Fly electronics.</sup>
+      <a href="https://github.com/DanielRawdah3651/KiCAD-PCB-Design-AIAA-DBF"><b>KiCAD PCB Design: AIAA DBF Mission 3</b></a><br />
+      <sup>Arduino Nano LED board I designed in KiCAD for Mission 3 (sensor lights) of the AIAA Design-Build-Fly competition, plus an introductory KiCAD practice board.</sup>
     </td>
   </tr>
 
