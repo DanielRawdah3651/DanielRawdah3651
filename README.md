@@ -68,19 +68,30 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" width="420" /> -->
+        <!-- <img src="IMAGE_URL" height="280" /> -->
       </a>
       <br />
       <b>KiCAD PCB Design</b><br />
       <sup>Schematic capture and board layout, the foundation for custom PCBs in my Design-Build-Fly electronics.</sup>
     </td>
   </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://github.com/DanielRawdah3651">
+        <!-- <img src="IMAGE_URL" height="280" /> -->
+      </a>
+      <br />
+      <b>DE2-115 FPGA Digital Design</b><br />
+      <sup>Verilog modules, testbenches, and top-level modules for a 2-bit greater-than circuit, sign-magnitude adder, universal binary counter, and 4-bit comparator, simulated in ModelSim and Quartus Prime.</sup>
+    </td>
+    <td align="center">
+      <a href="https://github.com/DanielRawdah3651">
+        <!-- <img src="IMAGE_URL" height="280" /> -->
+      </a>
+      <br />
+      <b>Neuromorphic (Event-Based) Imaging Research</b><br />
+      <sup>Research with an IEEE Fellow on event-based vision with neuromorphic cameras for object detection, tracking, and depth perception, using DV, jAER, and neural networks. Chosen as my senior capstone.</sup>
+    </td>
+  </tr>
 </table>
-
----
-
-## FPGA Digital Design (DE2-115)
-
-Verilog modules and testbenches (adders, comparators, counters) simulated in ModelSim and Quartus Prime.
-
-<!-- New FPGA content goes here. -->
