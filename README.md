@@ -59,12 +59,12 @@ If you’re interested in collaborating or discussing any of my projects, feel f
 
   <tr>
     <td align="center">
-      <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" width="420" /> -->
+      <a href="https://github.com/DanielRawdah3651/MOSFET-Analog-Amplifier-Lab">
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/MOSFET-Analog-Amplifier-Lab/main/MOSFET_Circuit_Images/images/handout_fig3_cs_voltage_gain_circuit.png" alt="BS170 common-source amplifier circuit" height="280" />
       </a>
       <br />
-      <b>DE2-115 FPGA Digital Design</b><br />
-      <sup>Verilog modules and testbenches (adders, comparators, counters) simulated in ModelSim and Quartus Prime.</sup>
+      <a href="https://github.com/DanielRawdah3651/MOSFET-Analog-Amplifier-Lab"><b>MOSFET Analog Amplifier Lab (BS170)</b></a><br />
+      <sup>Common-source amplifier, source follower, and MOSFET switch. Measured Q-point, gain, and output resistance compared with theory, plus a NOT-gate switch test.</sup>
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651">
@@ -76,3 +76,11 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
   </tr>
 </table>
+
+---
+
+## FPGA Digital Design (DE2-115)
+
+Verilog modules and testbenches (adders, comparators, counters) simulated in ModelSim and Quartus Prime.
+
+<!-- New FPGA content goes here. -->
