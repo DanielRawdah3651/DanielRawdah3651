@@ -78,12 +78,12 @@ If you’re interested in collaborating or discussing any of my projects, feel f
 
   <tr>
     <td align="center">
-      <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" height="280" /> -->
+      <a href="https://github.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1">
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1/main/FPGA_Lab_Images/images/lab1_4bit_gt_board_result.jpg" alt="DE2-115 board result for the 4-bit greater-than circuit" height="280" />
       </a>
       <br />
-      <b>DE2-115 FPGA Digital Design</b><br />
-      <sup>Verilog modules, testbenches, and top-level modules for a 2-bit greater-than circuit, sign-magnitude adder, universal binary counter, and 4-bit comparator, simulated in ModelSim and Quartus Prime.</sup>
+      <a href="https://github.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1"><b>DE2-115 FPGA Digital Design</b></a><br />
+      <sup>Lab 1: 2-bit and 4-bit greater-than comparators and a 2-to-4 decoder in Verilog, simulated in ModelSim and tested on the DE2-115 board with Quartus Prime.</sup>
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651">
