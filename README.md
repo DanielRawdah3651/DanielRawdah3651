@@ -79,7 +79,7 @@ If you’re interested in collaborating or discussing any of my projects, feel f
   <tr>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1">
-        <img src="https://raw.githubusercontent.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1/main/FPGA_Lab_Images/images/lab1_decoder_board_result.jpg" alt="DE2-115 board running the 2-to-4 decoder" height="280" />
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1/main/FPGA_Lab_Actual_Evidence/fpga_evidence_upload/assets/modelsim-2bit-comparator.jpg" alt="ModelSim waveform of the 2-bit greater-than comparator" height="280" />
       </a>
       <br />
       <a href="https://github.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1"><b>DE2-115 FPGA Digital Design</b></a><br />
