@@ -85,13 +85,5 @@ If you’re interested in collaborating or discussing any of my projects, feel f
       <a href="https://github.com/DanielRawdah3651/DE2-115-FPGA-Embedded-Systems-Lab-1"><b>DE2-115 FPGA Digital Design</b></a><br />
       <sup>Lab 1: 2-bit and 4-bit greater-than comparators and a 2-to-4 decoder in Verilog, simulated in ModelSim and tested on the DE2-115 board with Quartus Prime.</sup>
     </td>
-    <td align="center">
-      <a href="https://github.com/DanielRawdah3651">
-        <!-- <img src="IMAGE_URL" height="280" /> -->
-      </a>
-      <br />
-      <b>Neuromorphic (Event-Based) Imaging Research</b><br />
-      <sup>Research with an IEEE Fellow on event-based vision with neuromorphic cameras for object detection, tracking, and depth perception, using DV, jAER, and neural networks. Chosen as my senior capstone.</sup>
-    </td>
   </tr>
 </table>
