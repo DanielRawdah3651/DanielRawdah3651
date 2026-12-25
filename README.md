@@ -4,7 +4,7 @@ I’m a **Senior Electrical Engineering student at Manhattan University** (Math 
 
 I primarily work in **Python, C/C++, and Verilog**, building prototypes that connect sensors, onboard computing, and embedded hardware. My experience includes **ROS 2, SLAM, LiDAR, YOLO object detection, Raspberry Pi, Arduino, FPGA design (DE2-115), and PCB design in KiCAD**.
 
-I conduct research in **neuromorphic (event-based) imaging** for detection, tracking, and depth perception under an IEEE Fellow, and my smart-cane paper is **accepted at IEEE Healthcom 2026**. I’m the founding president of the **Robotics & AI Club** and the **IEEE Aerospace and Electronics Systems Society** at Manhattan University, and co-founder of **NeoSorter Engineering** (patent pending).
+I conduct research in **neuromorphic (event-based) imaging** for detection, tracking, and depth perception under an IEEE Fellow, and my smart-cane paper is **accepted at IEEE Healthcom 2026**. I’m the founding president of the **Robotics & AI Club** and the **IEEE Aerospace and Electronic Systems Society** at Manhattan University, and co-founder of **NeoSorter Engineering**.
 
 If you’re interested in collaborating or discussing any of my projects, feel free to connect! Reach out to me at drawdah01@manhattan.edu, or connect with me on LinkedIn:
 
@@ -49,11 +49,11 @@ If you’re interested in collaborating or discussing any of my projects, feel f
     </td>
     <td align="center">
       <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System">
-        <img src="https://raw.githubusercontent.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System/main/NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" alt="NeoSorter AI Waste Sorting Prototype" height="280" />
+        <img src="https://raw.githubusercontent.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System/main/NeoSorter_Portfolio_Assets/images/fig3_proof_of_concept_2.jpg" alt="NeoSorter benchtop prototype" height="280" />
       </a>
       <br />
       <a href="https://github.com/DanielRawdah3651/NeoSorter-AI-Waste-Sorting-System"><b>NeoSorter: AI Waste Sorting System</b></a><br />
-      <sup>Patent-pending startup. AI-powered trash and recycling sorter with Arduino-driven servos. Won $4,500 in innovation challenges.</sup>
+      <sup>Early-stage startup prototype. AI-powered trash and recycling sorter with Arduino-driven servos. Won $4,500 in innovation challenges.</sup>
     </td>
   </tr>
 
