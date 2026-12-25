@@ -1,10 +1,10 @@
 # Hi, I’m Daniel 👋
 
-I’m a **Senior Electrical Engineering student at Manhattan University** (Math minor, concentrations in **Applied AI** and **Power/Green Energy**) passionate about **robotics, embedded systems, computer vision, and aerospace**.
+I’m a **Senior Electrical Engineering student at Manhattan University** (B.S. expected May 2027; Math minor, concentrations in **Applied AI** and **Power/Green Energy**) focused on **robotics, aerospace systems, embedded systems, and computer vision**. I’m looking for robotics and aerospace engineering roles after graduation.
 
 I primarily work in **Python, C/C++, and Verilog**, building prototypes that connect sensors, onboard computing, and embedded hardware. My experience includes **ROS 2, SLAM, LiDAR, YOLO object detection, Raspberry Pi, Arduino, FPGA design (DE2-115), and PCB design in KiCAD**.
 
-I conduct research in **neuromorphic (event-based) imaging** for detection, tracking, and depth perception under an IEEE Fellow, and my smart-cane paper is **accepted at IEEE Healthcom 2026**. I’m the founding president of the **Robotics & AI Club** and the **IEEE Aerospace and Electronic Systems Society** at Manhattan University, and co-founder of **NeoSorter Engineering**.
+I conduct undergraduate research with an IEEE Fellow on **event-based vision with neuromorphic cameras**, focusing on **material classification** (my Senior Capstone project). I’m a co-author on a submitted journal paper on polarization-based material classification of resident space objects, and my smart-cane paper is **accepted at IEEE Healthcom 2026**. I’m the founding president of the **Robotics & AI Club** and the **IEEE Aerospace and Electronic Systems Society** at Manhattan University, and co-founder of **NeoSorter Engineering**.
 
 If you’re interested in collaborating or discussing any of my projects, feel free to connect! Reach out to me at drawdah01@manhattan.edu, or connect with me on LinkedIn:
 
